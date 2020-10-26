@@ -2,9 +2,9 @@
 * `/login`
 
 * `/users/:userId` -user profile
-* `/users/:userId/events` -users event
-* `/users/:userId/tickets` - users tickets
+* `/users/:userId/practice_cards` -users practice cards
+* `/users/:userId/lessons` - users lessons
 
-* `/event/new` - create an event
-* `/event/:eventId` - event show
-* `/event/:eventId/edit` - patch event
+* `/category/:categoryId` - category show
+
+
