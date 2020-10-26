@@ -1,0 +1,1 @@
+SignSetta is an application ment to help people learn how to use sign language 
