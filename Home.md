@@ -4,5 +4,5 @@ Welcome to the Signsetta wiki!
 * [Database Schema](#)
 * [MVP List](#)
 * [Sample State](#)
-* [Frontend Routes](#)
+* [Frontend Routes](https://github.com/spacepumpkin/Signsetta/wiki/Frontend-Routes)
 * [Backend Routes](#)
