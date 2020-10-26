@@ -5,6 +5,7 @@
 * `/users/:userId/practice_cards` -users practice cards
 * `/users/:userId/lessons` - users lessons
 
-* `/category/:categoryId` - category show
+* `/categories/:categoryId` - category show
+* `/categories` - category index
 
 
