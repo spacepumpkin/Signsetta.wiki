@@ -6,7 +6,7 @@ Users of SignSetta will be able to browse the categories of various sign languag
 
 ## What software does SignSetta use?
 
-SignSetta is built with the MERN stack, which uses Express, React, MongoDB, and Node. The frontend uses the React-Redux cycle while the database in the backend uses MongoDB and Express.
+SignSetta is built with the MERN stack, which uses Express, React, MongoDB, and Node. The frontend uses the React-Redux cycle while the database in the backend uses MongoDB and Express. SignSetta takes advantage of the asynchronous nature of Node to allow for multiple actions to take place while avoiding multithreading.
 
 ## Who can use SignSetta?
 
