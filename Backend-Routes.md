@@ -10,4 +10,11 @@
 * GET `/api/users/:id` - gets current user profile
 * POST `/api/user` - sign up user
 
+## lessons
+* GET `/api/users/:id` - gets current lesson
 
+## categories
+* GET `/api/users/:id` - gets current category
+
+## practice cards
+* GET `/api/users/:id` - gets current category
