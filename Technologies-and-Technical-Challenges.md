@@ -17,7 +17,7 @@ The frontend will be built and displayed using the react-redux cycle. Flashcards
 
 Technical challenges:
 
-*Connecting AWS to mongoDB
-*Reading data from MongoDB database and organizing for display
-*Implementing different searches for individual flashcards and lessons
-*Creating a functioning search bar
+* Connecting AWS to mongoDB
+* Reading data from MongoDB database and organizing for display
+* Implementing different searches for individual flashcards and lessons
+* Creating a functioning search bar
