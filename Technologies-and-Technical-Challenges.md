@@ -6,8 +6,10 @@ Our backend will be designed to work on both mobile and web. The frontend and ba
 
 Technical challenges:
 
-Incorporating the user scores and tiers within the database along with a user's particular mastery of specific flashcards within lessons.
-Connecting the Chrome extension’s data collection to the MongoDB database
+* Learning how to find cards with a certain attribute
+* Knowing when to filter data in the frontend in the backend
+* Getting the user's cards and a category's cards
+
 
 ### Frontend: React/Node.js
 
@@ -15,5 +17,7 @@ The frontend will be built and displayed using the react-redux cycle. Flashcards
 
 Technical challenges:
 
-Reading data from MongoDB database and organizing for display
-Implementing different searches for individual flashcards and lessons
+*Connecting AWS to mongoDB
+*Reading data from MongoDB database and organizing for display
+*Implementing different searches for individual flashcards and lessons
+*Creating a functioning search bar
